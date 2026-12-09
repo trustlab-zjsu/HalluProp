@@ -115,3 +115,18 @@ python eval_intervention.py \
   --model gpt-4o \
   --R_rounds 3
 ```
+
+## Citation
+
+This paper was accepted at AAAI 2027. The [preprint](https://arxiv.org/abs/2607.26836) is available on arXiv.
+
+```bibtex
+@inproceedings{lin2027halluprop,
+  title = {Before Agents Speak: Pre-hoc Failure Risk Inference in Multi-Agent Systems},
+  author = {Lin, Shi and Wang, Chenpei and Qian, Peng and Kong, Dezhang and Li, Minghao and Li, Yufeng and Wang, Xun},
+  booktitle = {The 41st AAAI Conference on Artificial Intelligence (AAAI-27)},
+  year = {2027},
+  note = {Accepted at AAAI 2027},
+  url = {https://arxiv.org/abs/2607.26836}
+}
+```
