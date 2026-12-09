@@ -118,8 +118,6 @@ python eval_intervention.py \
 
 ## Citation
 
-Accepted at AAAI 2027. Google Scholar exports the arXiv preprint.
-
 [arXiv](https://arxiv.org/abs/2607.26836) · [Google Scholar](https://scholar.google.com/scholar?q=%22Before+Agents+Speak%3A+Pre-hoc+Failure+Risk+Inference+in+Multi-Agent+Systems%22)
 
 ```bibtex
